@@ -204,7 +204,7 @@
   };
 
   // Interactive Services selection & pre-filled email inquiry
-  const RECIPIENT_EMAIL = 'shahidayub5218@gmail.com';
+  const RECIPIENT_EMAIL = 'shahidayubi5218@gmail.com';
   const serviceCards = Array.from(document.querySelectorAll('.service-card'));
   const inquiryChips = Array.from(document.querySelectorAll('.inquiry-chip'));
   const selectionBar = document.getElementById('service-selection-bar');
