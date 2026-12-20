@@ -33,10 +33,10 @@
   --text-soft: #858c87;
   --border: #262c29;
   --border-strong: #353e3a;
-  --accent: #2dd4bf;
-  --accent-hover: #5eead4;
-  --accent-soft: rgba(45, 212, 191, 0.1);
-  --accent-border: rgba(45, 212, 191, 0.28);
+  --accent: #c59833;
+  --accent-hover: #d6aa45;
+  --accent-soft: rgba(197, 152, 51, 0.12);
+  --accent-border: rgba(197, 152, 51, 0.34);
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
   --shadow-md: 0 8px 28px rgba(0, 0, 0, 0.35);
   --header-bg: rgba(15, 17, 16, 0.82);
@@ -158,7 +158,7 @@ code {
 }
 
 [data-theme='dark'] .brand-mark {
-  color: #0b1917;
+  color: #141108;
 }
 
 .nav {
@@ -277,8 +277,8 @@ code {
 }
 
 [data-theme='dark'] .btn-primary {
-  color: #0b1917;
-  box-shadow: 0 2px 14px rgba(45, 212, 191, 0.18);
+  color: #141108;
+  box-shadow: 0 2px 14px rgba(197, 152, 51, 0.22);
 }
 
 .btn-secondary {
@@ -1110,7 +1110,7 @@ code {
 }
 
 [data-theme='dark'] .service-card[aria-pressed='true'] .service-check {
-  color: #0b1917;
+  color: #141108;
 }
 
 .service-foot {
@@ -1255,7 +1255,7 @@ code {
 }
 
 [data-theme='dark'] .filter-btn.is-active {
-  color: #0b1917;
+  color: #141108;
 }
 
 .projects-grid {
