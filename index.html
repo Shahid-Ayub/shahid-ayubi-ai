@@ -53,10 +53,10 @@
       </a>
 
       <nav class="nav" id="nav" aria-label="Primary navigation">
-        <a href="#workflows" class="nav-link">Workflows</a>
+        <a href="#demo" class="nav-link">Demo</a>
+        <a href="#services" class="nav-link">Services</a>
         <a href="#projects" class="nav-link">Projects</a>
         <a href="#experience" class="nav-link">Experience</a>
-        <a href="#skills" class="nav-link">Skills</a>
         <a href="#contact" class="nav-link">Contact</a>
       </nav>
 
@@ -235,8 +235,267 @@
       </div>
     </section>
 
+    <!-- Live Demo -->
+    <section class="section section-alt" id="demo">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Proof in Action</p>
+          <h2 class="section-title">Watch a real AI agent run end-to-end</h2>
+          <p class="section-desc">
+            A 46-second screen recording of my <strong>n8n LinkedIn AI Agent</strong> researching a topic live on the web, generating a custom diagram, and publishing directly to LinkedIn in 27.2 seconds.
+          </p>
+        </div>
+
+        <div class="demo-shell reveal">
+          <div class="demo-player-card">
+            <div class="demo-chrome">
+              <div class="chrome-dots" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <span class="chrome-title">n8n &middot; Linkedin ai agent &mdash; Live Execution</span>
+              <span class="chrome-duration">0:46</span>
+            </div>
+            <div class="demo-video-wrap">
+              <video
+                id="demo-video"
+                class="demo-video"
+                controls
+                playsinline
+                preload="metadata"
+                poster="demo-poster.jpg"
+                width="1280"
+                height="720"
+                aria-label="Live walkthrough of Shahid Ayubi's n8n LinkedIn AI Agent workflow"
+              >
+                <source src="linkedin-agent-demo.mp4" type="video/mp4" />
+                Your browser does not support embedded video. You can
+                <a href="linkedin-agent-demo.mp4">download the demo video here</a>.
+              </video>
+            </div>
+            <div class="demo-metrics" aria-label="Recorded execution metrics">
+              <div class="demo-metric">
+                <strong>27.2s</strong>
+                <span>Total runtime</span>
+              </div>
+              <div class="demo-metric">
+                <strong>~4,226</strong>
+                <span>Tokens used</span>
+              </div>
+              <div class="demo-metric">
+                <strong>6 nodes</strong>
+                <span>Fully automated</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="demo-chapters-card" aria-label="Video chapters">
+            <div class="demo-chapters-head">
+              <span class="mono-label">Walkthrough Chapters</span>
+              <span class="badge-subtle">Click to jump</span>
+            </div>
+
+            <div class="chapter-list" id="chapter-list">
+              <button type="button" class="chapter-btn is-active" data-time="0">
+                <span class="chapter-time">00:00</span>
+                <span class="chapter-body">
+                  <strong>Form Trigger</strong>
+                  <span>Submit topic &amp; target audience</span>
+                </span>
+              </button>
+
+              <button type="button" class="chapter-btn" data-time="11">
+                <span class="chapter-time">00:11</span>
+                <span class="chapter-body">
+                  <strong>AI Research &amp; Writing</strong>
+                  <span>OpenAI + Tavily web search tool</span>
+                </span>
+              </button>
+
+              <button type="button" class="chapter-btn" data-time="18">
+                <span class="chapter-time">00:18</span>
+                <span class="chapter-body">
+                  <strong>Diagram Generation</strong>
+                  <span>OpenAI prompt + Cloudflare image API</span>
+                </span>
+              </button>
+
+              <button type="button" class="chapter-btn" data-time="25">
+                <span class="chapter-time">00:25</span>
+                <span class="chapter-body">
+                  <strong>Auto-Publish to LinkedIn</strong>
+                  <span>JS code node &rarr; LinkedIn post API</span>
+                </span>
+              </button>
+
+              <button type="button" class="chapter-btn" data-time="32">
+                <span class="chapter-time">00:32</span>
+                <span class="chapter-body">
+                  <strong>Verified Live Post</strong>
+                  <span>Text &amp; diagram live on feed</span>
+                </span>
+              </button>
+            </div>
+
+            <div class="demo-chapters-foot">
+              <a href="#services" class="btn btn-primary btn-sm demo-cta" id="request-demo-service">
+                Request this workflow &rarr;
+              </a>
+              <a href="https://youtube.com/@shahidayubi-1809" target="_blank" rel="noopener noreferrer" class="demo-yt-link">
+                More demos on YouTube &#8599;
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Services</p>
+          <h2 class="section-title">Select the services you need</h2>
+          <p class="section-desc">
+            Click one or more services below to build your request, then send it straight to my email in one click.
+          </p>
+        </div>
+
+        <div class="services-grid" id="services-grid">
+          <button type="button" class="card service-card reveal" aria-pressed="false" data-service="Speed-to-Lead Automation">
+            <div class="service-top">
+              <span class="service-kicker">Lead Ops</span>
+              <span class="service-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+            </div>
+            <h3 class="card-title">Speed-to-Lead Automation</h3>
+            <p class="card-desc">
+              Capture inbound leads, qualify them with AI, send instant personalized replies, book calls, and log records to your CRM or Sheets.
+            </p>
+            <div class="service-foot">
+              <span class="service-meta">n8n &middot; LLMs &middot; CRM</span>
+              <span class="service-state">Select</span>
+            </div>
+          </button>
+
+          <button type="button" class="card service-card reveal" aria-pressed="false" data-service="AI Agents & Custom Workflows">
+            <div class="service-top">
+              <span class="service-kicker">Custom Build</span>
+              <span class="service-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+            </div>
+            <h3 class="card-title">AI Agents &amp; Custom Workflows</h3>
+            <p class="card-desc">
+              Bespoke n8n workflows, Python scripts, and LLM agents connected to your existing APIs, webhooks, Slack, Notion, and HubSpot.
+            </p>
+            <div class="service-foot">
+              <span class="service-meta">Python &middot; APIs &middot; OpenAI</span>
+              <span class="service-state">Select</span>
+            </div>
+          </button>
+
+          <button type="button" class="card service-card reveal" aria-pressed="false" data-service="Client Onboarding Systems">
+            <div class="service-top">
+              <span class="service-kicker">Operations</span>
+              <span class="service-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+            </div>
+            <h3 class="card-title">Client Onboarding Systems</h3>
+            <p class="card-desc">
+              Automatically create Drive folders, Slack channels, welcome emails, and project boards the moment a client signs or pays.
+            </p>
+            <div class="service-foot">
+              <span class="service-meta">Workspace &middot; Slack &middot; Notion</span>
+              <span class="service-state">Select</span>
+            </div>
+          </button>
+
+          <button type="button" class="card service-card reveal" aria-pressed="false" data-service="LinkedIn Content Engine">
+            <div class="service-top">
+              <span class="service-kicker">Content</span>
+              <span class="service-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+            </div>
+            <h3 class="card-title">LinkedIn Content Engine</h3>
+            <p class="card-desc">
+              Turn a trending topic into a clear, ready-to-publish LinkedIn post with explanations, supporting visuals, and scheduled posting.
+            </p>
+            <div class="service-foot">
+              <span class="service-meta">AI Copy &middot; Visuals &middot; Auto-Post</span>
+              <span class="service-state">Select</span>
+            </div>
+          </button>
+
+          <button type="button" class="card service-card reveal" aria-pressed="false" data-service="Inbox & Data Triage">
+            <div class="service-top">
+              <span class="service-kicker">Productivity</span>
+              <span class="service-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+            </div>
+            <h3 class="card-title">Inbox &amp; Data Triage</h3>
+            <p class="card-desc">
+              Summarize daily inbound emails, classify and route inquiries to the right person, and draft clean, accurate replies automatically.
+            </p>
+            <div class="service-foot">
+              <span class="service-meta">Email AI &middot; Routing &middot; Sheets</span>
+              <span class="service-state">Select</span>
+            </div>
+          </button>
+
+          <button type="button" class="card service-card reveal" aria-pressed="false" data-service="Free 60-Second Workflow Audit">
+            <div class="service-top">
+              <span class="service-kicker">Free Start</span>
+              <span class="service-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </span>
+            </div>
+            <h3 class="card-title">Free 60-Second Workflow Audit</h3>
+            <p class="card-desc">
+              Not sure what to automate first? Share one manual task and I&rsquo;ll send a quick custom workflow idea &mdash; no sales pitch.
+            </p>
+            <div class="service-foot">
+              <span class="service-meta">Free &middot; Custom Idea</span>
+              <span class="service-state">Select</span>
+            </div>
+          </button>
+        </div>
+
+        <div class="service-selection-bar reveal" id="service-selection-bar" aria-live="polite">
+          <div class="selection-bar-text">
+            <strong id="selection-count">0 services selected</strong>
+            <span id="selection-summary">Tap any service card above to include it in your email.</span>
+          </div>
+          <a href="#contact" class="btn btn-primary" id="continue-to-inquiry">
+            <span>Continue to Email</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <!-- Workflows -->
-    <section class="section" id="workflows">
+    <section class="section section-alt" id="workflows">
       <div class="container">
         <div class="workflows-intro reveal">
           <div class="section-head">
@@ -369,7 +628,7 @@
     </section>
 
     <!-- Projects -->
-    <section class="section section-alt" id="projects">
+    <section class="section" id="projects">
       <div class="container">
         <div class="section-head-row reveal">
           <div class="section-head">
@@ -565,7 +824,7 @@
     </section>
 
     <!-- Experience & Education -->
-    <section class="section" id="experience">
+    <section class="section section-alt" id="experience">
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">Background</p>
@@ -649,7 +908,7 @@
     </section>
 
     <!-- Skills -->
-    <section class="section section-alt" id="skills">
+    <section class="section" id="skills">
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">Capabilities</p>
@@ -701,7 +960,7 @@
     </section>
 
     <!-- Contact -->
-    <section class="section" id="contact">
+    <section class="section section-alt" id="contact">
       <div class="container">
         <div class="contact-panel reveal">
           <img
@@ -714,30 +973,68 @@
             decoding="async"
           />
           <div class="contact-copy">
-            <p class="eyebrow">Let&rsquo;s Work Together</p>
-            <h2 class="section-title">Want to see what you can automate first?</h2>
+            <p class="eyebrow">Send a Request</p>
+            <h2 class="section-title">Tell me what you want to automate</h2>
             <p class="section-desc">
-              Send me an email with <strong>&ldquo;AUDIT&rdquo;</strong> (or message me on LinkedIn) and
-              I&rsquo;ll send you a 60-second custom workflow idea for your team &mdash; no sales pitch.
+              Pick services above (or toggle them below), add a quick note, and open a pre-filled email or copy the message to send anywhere.
             </p>
           </div>
 
-          <div class="contact-actions">
-            <a href="mailto:shahidayub5218@gmail.com?subject=AUDIT%20-%20Custom%20Workflow%20Idea" class="btn btn-primary btn-lg">
-              Email me &ldquo;AUDIT&rdquo;
-            </a>
+          <form class="inquiry-form" id="inquiry-form" novalidate>
+            <div class="inquiry-field">
+              <label class="inquiry-label">Selected services</label>
+              <div class="inquiry-chips" id="inquiry-chips" role="group" aria-label="Toggle services to include">
+                <button type="button" class="inquiry-chip" aria-pressed="false" data-service="Speed-to-Lead Automation">Speed-to-Lead</button>
+                <button type="button" class="inquiry-chip" aria-pressed="false" data-service="AI Agents & Custom Workflows">AI Agents</button>
+                <button type="button" class="inquiry-chip" aria-pressed="false" data-service="Client Onboarding Systems">Onboarding</button>
+                <button type="button" class="inquiry-chip" aria-pressed="false" data-service="LinkedIn Content Engine">LinkedIn Engine</button>
+                <button type="button" class="inquiry-chip" aria-pressed="false" data-service="Inbox & Data Triage">Inbox Triage</button>
+                <button type="button" class="inquiry-chip" aria-pressed="false" data-service="Free 60-Second Workflow Audit">Free Audit</button>
+              </div>
+            </div>
 
-            <button type="button" class="btn btn-secondary btn-lg copy-btn" id="copy-email" data-email="shahidayub5218@gmail.com">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-              </svg>
-              <span id="copy-email-label">Copy email</span>
-            </button>
-          </div>
+            <div class="inquiry-row">
+              <div class="inquiry-field">
+                <label class="inquiry-label" for="inquiry-name">Your name</label>
+                <input type="text" id="inquiry-name" class="inquiry-input" placeholder="e.g. Ali Khan" autocomplete="name" />
+              </div>
+              <div class="inquiry-field">
+                <label class="inquiry-label" for="inquiry-email">Your email (optional)</label>
+                <input type="email" id="inquiry-email" class="inquiry-input" placeholder="you@company.com" autocomplete="email" />
+              </div>
+            </div>
+
+            <div class="inquiry-field">
+              <label class="inquiry-label" for="inquiry-note">Project note or bottleneck</label>
+              <textarea id="inquiry-note" class="inquiry-input inquiry-textarea" rows="3" placeholder="Briefly describe the manual task or tools you use (e.g. HubSpot, Gmail, Notion, Slack)..."></textarea>
+            </div>
+
+            <div class="contact-actions">
+              <button type="submit" class="btn btn-primary btn-lg" id="send-email-btn">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <span>Send via Email</span>
+              </button>
+
+              <button type="button" class="btn btn-secondary btn-lg copy-btn" id="copy-inquiry-btn">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span id="copy-inquiry-label">Copy inquiry</span>
+              </button>
+            </div>
+            <p class="inquiry-hint" id="inquiry-feedback" aria-live="polite">
+              Opens your email app addressed to <strong>shahidayub5218@gmail.com</strong> with your selections pre-filled.
+            </p>
+          </form>
 
           <div class="contact-meta">
-            <span>shahidayub5218@gmail.com</span>
+            <button type="button" class="inline-copy-btn" id="copy-email" data-email="shahidayub5218@gmail.com">
+              <span id="copy-email-label">shahidayub5218@gmail.com</span>
+            </button>
             <span class="meta-sep">&middot;</span>
             <a href="https://www.linkedin.com/in/shahid-ayubi-ai" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <span class="meta-sep">&middot;</span>
