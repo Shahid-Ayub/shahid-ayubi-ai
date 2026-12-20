@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shahid Ayubi — AI Engineer &amp; Automation Builder</title>
+  <meta
+    name="description"
+    content="Portfolio of Shahid Ayubi, Co-Founder at Tariq &amp; Co. Tech and B.S. Artificial Intelligence student building AI agents, ML projects, and n8n workflow automations."
+  />
+  <meta property="og:title" content="Shahid Ayubi — AI Engineer &amp; Automation Builder" />
+  <meta
+    property="og:description"
+    content="Practical AI agents, machine learning applications, and n8n automations for agencies and B2B founders."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0f766e" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f766e'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif' font-weight='700' font-size='28' fill='%23ffffff'%3ESA%3C/text%3E%3C/svg%3E"
+  />
+
+  <script>
+    (function () {
+      try {
+        const stored = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (stored === 'dark' || (!stored && prefersDark)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (_) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Shahid Ayubi home">
+        <span class="brand-mark" aria-hidden="true">SA</span>
+        <span class="brand-name">Shahid Ayubi</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary navigation">
+        <a href="#workflows" class="nav-link">Workflows</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Toggle theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary header-cta">Get a Workflow Audit</a>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Co-Founder @ Tariq &amp; Co. Tech &middot; Rawalpindi, Pakistan</span>
+          </div>
+
+          <h1 class="hero-title reveal">
+            Building practical <span class="accent">AI agents</span>, ML systems &amp; n8n automations.
+          </h1>
+
+          <p class="hero-subtitle reveal">
+            I&rsquo;m Shahid Ayubi, a B.S. Artificial Intelligence student and automation builder.
+            I help agencies and B2B founders eliminate repetitive manual work across lead follow-up,
+            client onboarding, and operations &mdash; without replacing the tools they already use.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Request Free Audit</a>
+          </div>
+
+          <div class="social-row reveal" aria-label="Social links">
+            <a href="https://github.com/Shahid-Ayub" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub profile">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/shahid-ayubi-ai" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn profile">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://youtube.com/@shahidayubi-1809" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="YouTube channel">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"></path>
+              </svg>
+              <span>YouTube</span>
+            </a>
+            <a href="mailto:shahidayub5218@gmail.com" class="social-link" aria-label="Send email">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Portrait Card -->
+        <aside class="hero-card hero-portrait-card reveal" aria-label="Portrait of Shahid Ayubi">
+          <div class="portrait-frame">
+            <img
+              src="assets/profile.jpg"
+              alt="Shahid Ayubi, Co-Founder at Tariq &amp; Co. Tech"
+              class="portrait-img"
+              width="600"
+              height="680"
+              loading="eager"
+              decoding="sync"
+            />
+          </div>
+
+          <div class="portrait-meta">
+            <div class="portrait-id">
+              <strong>Shahid Ayubi</strong>
+              <span>AI Engineer &middot; Co-Founder @ Tariq &amp; Co. Tech</span>
+            </div>
+            <span class="badge-subtle">Available</span>
+          </div>
+
+          <div class="hero-card-footer">
+            <div class="mini-stat">
+              <span class="mini-stat-value">13</span>
+              <span class="mini-stat-label">Public repos</span>
+            </div>
+            <div class="mini-stat">
+              <span class="mini-stat-value">4+</span>
+              <span class="mini-stat-label">Core workflows</span>
+            </div>
+            <div class="mini-stat">
+              <span class="mini-stat-value">2028</span>
+              <span class="mini-stat-label">B.S. AI grad</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Workflows -->
+    <section class="section" id="workflows">
+      <div class="container">
+        <div class="workflows-intro reveal">
+          <div class="section-head">
+            <p class="eyebrow">What I Automate</p>
+            <h2 class="section-title">Practical systems that remove manual busywork</h2>
+            <p class="section-desc">
+              Designed around the tools your team already relies on &mdash; Google Workspace, Notion, HubSpot, Slack, and custom APIs. Switch tabs to inspect how each pipeline runs end-to-end.
+            </p>
+          </div>
+
+          <div class="hero-card blueprint-card" aria-label="Interactive automation pipeline preview">
+            <div class="hero-card-header">
+              <span class="mono-label">live blueprint</span>
+              <span class="badge-subtle" id="pipeline-status">speed-to-lead</span>
+            </div>
+
+            <div class="pipeline-tabs" role="tablist" aria-label="Preview workflows">
+              <button type="button" class="pipeline-tab is-active" role="tab" aria-selected="true" data-pipeline="lead">Lead Ops</button>
+              <button type="button" class="pipeline-tab" role="tab" aria-selected="false" data-pipeline="content">LinkedIn</button>
+              <button type="button" class="pipeline-tab" role="tab" aria-selected="false" data-pipeline="onboard">Onboarding</button>
+            </div>
+
+            <ol class="pipeline-steps" id="pipeline-steps">
+              <li class="pipeline-step">
+                <span class="step-index">01</span>
+                <div class="step-body">
+                  <strong>Webhook Capture</strong>
+                  <span>Inbound form, email, or DM received</span>
+                </div>
+                <span class="step-tag">Trigger</span>
+              </li>
+              <li class="pipeline-step is-highlight">
+                <span class="step-index">02</span>
+                <div class="step-body">
+                  <strong>LLM Qualification</strong>
+                  <span>Score intent, extract details &amp; draft reply</span>
+                </div>
+                <span class="step-tag">AI Agent</span>
+              </li>
+              <li class="pipeline-step">
+                <span class="step-index">03</span>
+                <div class="step-body">
+                  <strong>Calendar &amp; Reply</strong>
+                  <span>Instant personalized email + booking link</span>
+                </div>
+                <span class="step-tag">Action</span>
+              </li>
+              <li class="pipeline-step">
+                <span class="step-index">04</span>
+                <div class="step-body">
+                  <strong>CRM / Sheets Log</strong>
+                  <span>Structured lead record synced automatically</span>
+                </div>
+                <span class="step-tag">Sync</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="workflows-grid">
+          <article class="card workflow-card reveal">
+            <div class="workflow-num">01</div>
+            <h3 class="card-title">Speed-to-Lead Automation</h3>
+            <p class="card-desc">
+              Capture warm inbound leads, qualify them with an AI agent, send an instant personalized reply, share a booking link, and log everything to your CRM or Sheets.
+            </p>
+            <div class="flow-chain" aria-label="Workflow steps">
+              <span>Lead In</span>
+              <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+              <span>AI Qualify</span>
+              <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+              <span>Reply &amp; Book</span>
+              <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+              <span>CRM Log</span>
+            </div>
+          </article>
+
+          <article class="card workflow-card reveal">
+            <div class="workflow-num">02</div>
+            <h3 class="card-title">Client Onboarding Systems</h3>
+            <p class="card-desc">
+              The moment a client signs or pays, automatically spin up Drive folders, Slack channels, welcome emails, and project task boards with zero manual setup.
+            </p>
+            <div class="flow-chain" aria-label="Workflow steps">
+              <span>Signed</span>
+              <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+              <span>Drive/Slack</span>
+              <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+              <span>Tasks</span>
+              <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+              <span>Welcome</span>
+            </div>
+          </article>
+
+          <article class="card workflow-card reveal">
+            <div class="workflow-num">03</div>
+            <h3 class="card-title">LinkedIn Content Generation</h3>
+            <p class="card-desc">
+              Turn a single trending topic input into a structured, ready-to-publish LinkedIn post complete with clear explanations, visuals, and scheduled publishing.
+            </p>
+            <div class="flow-chain" aria-label="Workflow steps">
+              <span>Topic Input</span>
+              <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+              <span>Draft Copy</span>
+              <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+              <span>Generate Visual</span>
+              <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+              <span>Auto Post</span>
+            </div>
+          </article>
+
+          <article class="card workflow-card reveal">
+            <div class="workflow-num">04</div>
+            <h3 class="card-title">Inbox &amp; Data Triage</h3>
+            <p class="card-desc">
+              Summarize daily inbound emails, classify and route inquiries to the right owner, and draft crisp, context-aware replies automatically.
+            </p>
+            <div class="flow-chain" aria-label="Workflow steps">
+              <span>Inbound Mail</span>
+              <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+              <span>Summarize</span>
+              <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+              <span>Route</span>
+              <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+              <span>Draft Reply</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head-row reveal">
+          <div class="section-head">
+            <p class="eyebrow">Selected Work</p>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-desc">
+              A selection of public AI agents, machine learning experiments, and web applications from GitHub.
+            </p>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter projects">
+            <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="ai">AI &amp; Agents</button>
+            <button type="button" class="filter-btn" data-filter="web">Web &amp; Tools</button>
+            <button type="button" class="filter-btn" data-filter="python">Python &amp; Data</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="card project-card reveal" data-category="ai python">
+            <div class="project-top">
+              <span class="project-lang"><span class="lang-dot lang-python"></span>Python</span>
+              <span class="project-date">Nov 2026</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://github.com/Shahid-Ayub/tariq-client-hunting-agent" target="_blank" rel="noopener noreferrer">
+                Client Hunting AI Agent
+              </a>
+            </h3>
+            <p class="card-desc">
+              Autonomous AI agent built for Tariq &amp; Co. Tech to discover qualified leads and automate personalized email outreach end-to-end.
+            </p>
+            <div class="tag-row">
+              <span class="tag">AI Agents</span>
+              <span class="tag">Lead Discovery</span>
+              <span class="tag">Automation</span>
+            </div>
+            <a href="https://github.com/Shahid-Ayub/tariq-client-hunting-agent" target="_blank" rel="noopener noreferrer" class="project-link">
+              View on GitHub
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <article class="card project-card reveal" data-category="ai python">
+            <div class="project-top">
+              <span class="project-lang"><span class="lang-dot lang-notebook"></span>Jupyter Notebook</span>
+              <span class="project-date">Sep 2026</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://github.com/Shahid-Ayub/AI_Blood_Report" target="_blank" rel="noopener noreferrer">
+                AI Blood Report Analyzer
+              </a>
+            </h3>
+            <p class="card-desc">
+              AI-powered application that analyzes blood report data and provides clear, accessible health insights via an integrated assistant guiding users through their metrics.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Healthcare AI</span>
+              <span class="tag">Data Analysis</span>
+              <span class="tag">LLM Assistant</span>
+            </div>
+            <a href="https://github.com/Shahid-Ayub/AI_Blood_Report" target="_blank" rel="noopener noreferrer" class="project-link">
+              View on GitHub
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <article class="card project-card reveal" data-category="ai web">
+            <div class="project-top">
+              <span class="project-lang"><span class="lang-dot lang-js"></span>JavaScript</span>
+              <span class="project-date">Sep 2026 &middot; &#9733; 1</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://github.com/Shahid-Ayub/ai-timetable-generator" target="_blank" rel="noopener noreferrer">
+                AI Timetable Scheduler
+              </a>
+            </h3>
+            <p class="card-desc">
+              Intelligent scheduling system that automatically generates optimized academic timetables with conflict detection and resource allocation in a single click.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Optimization</span>
+              <span class="tag">Conflict Detection</span>
+              <span class="tag">Web App</span>
+            </div>
+            <a href="https://github.com/Shahid-Ayub/ai-timetable-generator" target="_blank" rel="noopener noreferrer" class="project-link">
+              View on GitHub
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <article class="card project-card reveal" data-category="ai python">
+            <div class="project-top">
+              <span class="project-lang"><span class="lang-dot lang-python"></span>Python / ML</span>
+              <span class="project-date">Sep 2026</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://github.com/Shahid-Ayub/AI_Object_Recognition" target="_blank" rel="noopener noreferrer">
+                AI Object Recognition
+              </a>
+            </h3>
+            <p class="card-desc">
+              Machine learning image classification project built with Python to recognize and categorize objects accurately.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Computer Vision</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Python</span>
+            </div>
+            <a href="https://github.com/Shahid-Ayub/AI_Object_Recognition" target="_blank" rel="noopener noreferrer" class="project-link">
+              View on GitHub
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <article class="card project-card reveal" data-category="web">
+            <div class="project-top">
+              <span class="project-lang"><span class="lang-dot lang-web"></span>Web Platform</span>
+              <span class="project-date">Dec 2026</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://github.com/Shahid-Ayub/universitycomplaints.site" target="_blank" rel="noopener noreferrer">
+                University Complaints Portal
+              </a>
+            </h3>
+            <p class="card-desc">
+              Web-based platform empowering students to submit campus complaints securely, track resolution status, and manage records through a clean interface.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Web App</span>
+              <span class="tag">Issue Tracking</span>
+              <span class="tag">Student Tool</span>
+            </div>
+            <a href="https://github.com/Shahid-Ayub/universitycomplaints.site" target="_blank" rel="noopener noreferrer" class="project-link">
+              View on GitHub
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <article class="card project-card reveal" data-category="python">
+            <div class="project-top">
+              <span class="project-lang"><span class="lang-dot lang-python"></span>Python</span>
+              <span class="project-date">Jul 2025</span>
+            </div>
+            <h3 class="card-title">
+              <a href="https://github.com/Shahid-Ayub/Extract_data_form_web" target="_blank" rel="noopener noreferrer">
+                Web Data Extractor
+              </a>
+            </h3>
+            <p class="card-desc">
+              Python utilities for parsing text, locating targeted terms, and extracting structured information from web pages using libraries like BeautifulSoup.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Web Scraping</span>
+              <span class="tag">BeautifulSoup</span>
+              <span class="tag">Python</span>
+            </div>
+            <a href="https://github.com/Shahid-Ayub/Extract_data_form_web" target="_blank" rel="noopener noreferrer" class="project-link">
+              View on GitHub
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </article>
+        </div>
+
+        <div class="section-footer reveal">
+          <a href="https://github.com/Shahid-Ayub?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            Explore all 13 repositories on GitHub
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Background</p>
+          <h2 class="section-title">Experience, Education &amp; Certifications</h2>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="timeline-col reveal">
+            <h3 class="col-heading">Experience</h3>
+            <div class="timeline">
+              <article class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-meta">
+                  <span class="mono-label">Sep 2026 &ndash; Present</span>
+                  <span class="meta-sep">&middot;</span>
+                  <span>Pakistan</span>
+                </div>
+                <h4 class="timeline-role">Co-Founder</h4>
+                <p class="timeline-org">Tariq &amp; Co. Tech</p>
+                <ul class="timeline-bullets">
+                  <li>Building custom AI Agents and n8n workflow automations for B2B service businesses and founders.</li>
+                  <li>Designed end-to-end lead capture, AI qualification, and automated calendar booking pipelines using n8n, webhooks, and LLMs.</li>
+                  <li>Built automated client onboarding workflows connecting forms, Google Workspace, Slack, and project trackers to eliminate manual setup.</li>
+                  <li>Create technical walkthroughs and live workflow demos on YouTube (<code>@shahidayubi-1809</code>).</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <div class="timeline-col reveal">
+            <h3 class="col-heading">Education</h3>
+            <div class="timeline">
+              <article class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-meta">
+                  <span class="mono-label">2024 &ndash; 2028</span>
+                </div>
+                <h4 class="timeline-role">B.S. in Artificial Intelligence</h4>
+                <p class="timeline-org">University of Engineering and Technology, Mardan</p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-meta">
+                  <span class="mono-label">Feb 2015 &ndash; Mar 2022</span>
+                </div>
+                <h4 class="timeline-role">Pre-Medical Studies</h4>
+                <p class="timeline-org">Army Public School &mdash; (APSACS)</p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="certs-block reveal">
+          <h3 class="col-heading">Certifications</h3>
+          <div class="certs-grid">
+            <div class="cert-card">
+              <span class="cert-icon" aria-hidden="true">Py</span>
+              <div>
+                <strong>Using Python to Access Web Data</strong>
+                <span>Python &amp; Web APIs</span>
+              </div>
+            </div>
+            <div class="cert-card">
+              <span class="cert-icon" aria-hidden="true">Py</span>
+              <div>
+                <strong>Python Data Structures</strong>
+                <span>Core Algorithms &amp; Structures</span>
+              </div>
+            </div>
+            <div class="cert-card">
+              <span class="cert-icon" aria-hidden="true">Py</span>
+              <div>
+                <strong>Programming for Everybody</strong>
+                <span>Getting Started with Python</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Capabilities</p>
+          <h2 class="section-title">Tools &amp; Tech Stack</h2>
+          <p class="section-desc">
+            Technologies I use to design intelligent workflows, train and integrate models, and ship reliable automations.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card skill-card reveal">
+            <h3 class="skill-group-title">AI &amp; Automation</h3>
+            <div class="tag-row">
+              <span class="tag tag-lg">AI Automation</span>
+              <span class="tag tag-lg">n8n</span>
+              <span class="tag tag-lg">AI Agents</span>
+              <span class="tag tag-lg">OpenAI / LLM Agents</span>
+              <span class="tag tag-lg">Machine Learning</span>
+              <span class="tag tag-lg">Prompt Workflows</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal">
+            <h3 class="skill-group-title">Engineering &amp; Data</h3>
+            <div class="tag-row">
+              <span class="tag tag-lg">Python</span>
+              <span class="tag tag-lg">Webhooks</span>
+              <span class="tag tag-lg">REST APIs</span>
+              <span class="tag tag-lg">JavaScript</span>
+              <span class="tag tag-lg">BeautifulSoup</span>
+              <span class="tag tag-lg">Jupyter Notebook</span>
+              <span class="tag tag-lg">C++</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal">
+            <h3 class="skill-group-title">Integrations &amp; Platforms</h3>
+            <div class="tag-row">
+              <span class="tag tag-lg">Google Workspace</span>
+              <span class="tag tag-lg">Notion</span>
+              <span class="tag tag-lg">HubSpot</span>
+              <span class="tag tag-lg">Slack</span>
+              <span class="tag tag-lg">CRM Automation</span>
+              <span class="tag tag-lg">GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <img
+            src="assets/profile.jpg"
+            alt="Shahid Ayubi"
+            class="contact-avatar"
+            width="64"
+            height="64"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="contact-copy">
+            <p class="eyebrow">Let&rsquo;s Work Together</p>
+            <h2 class="section-title">Want to see what you can automate first?</h2>
+            <p class="section-desc">
+              Send me an email with <strong>&ldquo;AUDIT&rdquo;</strong> (or message me on LinkedIn) and
+              I&rsquo;ll send you a 60-second custom workflow idea for your team &mdash; no sales pitch.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a href="mailto:shahidayub5218@gmail.com?subject=AUDIT%20-%20Custom%20Workflow%20Idea" class="btn btn-primary btn-lg">
+              Email me &ldquo;AUDIT&rdquo;
+            </a>
+
+            <button type="button" class="btn btn-secondary btn-lg copy-btn" id="copy-email" data-email="shahidayub5218@gmail.com">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span id="copy-email-label">Copy email</span>
+            </button>
+          </div>
+
+          <div class="contact-meta">
+            <span>shahidayub5218@gmail.com</span>
+            <span class="meta-sep">&middot;</span>
+            <a href="https://www.linkedin.com/in/shahid-ayubi-ai" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <span class="meta-sep">&middot;</span>
+            <a href="https://github.com/Shahid-Ayub" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <span class="meta-sep">&middot;</span>
+            <a href="https://youtube.com/@shahidayubi-1809" target="_blank" rel="noopener noreferrer">YouTube Demos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Shahid Ayubi &middot; Rawalpindi, Pakistan</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
